@@ -3,7 +3,7 @@ from slack_sdk import WebClient
 from database import get_ideas
 
 
-def app_home_opened(client: WebClient, event: dict, logger: Logger):
+def app_home_opened_callback(client: WebClient, event: dict, logger: Logger):
     # ignore the app_home_opened event for anything but the Home tab
     if event["tab"] != "home":
         return
